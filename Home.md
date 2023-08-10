@@ -8,6 +8,6 @@ Welcome to the how-to-do wiki!
 
 - [macos zsh prompt add git branch](macos-zsh-prompt-add-git-branch)
 
-`#Mac | #App | #mas`
+`#mac | #app | #mas`
 
 - [MacOS mas uninstall error Not installed](MacOS-mas-uninstall-error-Not-installed)
