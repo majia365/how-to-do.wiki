@@ -13,4 +13,4 @@ Welcome to the how-to-do wiki!
 
 `#mac | #app | #mas`
 
-- [MacOS mas uninstall error Not installed](mackos-mas-uninstall-error-not-installed)
+- [MacOS mas uninstall error Not installed](macos-mas-uninstall-error-not-installed)
